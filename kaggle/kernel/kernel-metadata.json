@@ -1,0 +1,13 @@
+{
+  "id": "ghassenlatrach/football-tactical-ai-training",
+  "title": "Football Tactical AI Training",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["ghassenlatrach/football-tactical-ai-datasets"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# large / generated files
+*.pt
+*.onnx
+data/videos/*
+!data/videos/.gitkeep
+outputs/
+runs/
+
+# Kaggle upload staging
+kaggle/_upload/
+kaggle/output/
