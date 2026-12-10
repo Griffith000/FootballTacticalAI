@@ -10,6 +10,8 @@ __pycache__/
 *.onnx
 data/videos/*
 !data/videos/.gitkeep
+!data/videos/0bfacc_0.mp4
+!data/videos/15sec_input_720p.mp4
 outputs/
 runs/
 

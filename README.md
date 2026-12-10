@@ -132,7 +132,7 @@ FootballTacticalAI/
 ├── notebooks/train_models_kaggle.ipynb
 ├── kaggle/            # CLI training: dataset upload + GPU kernel
 ├── models/            # trained weights (included)
-├── data/videos/       # input clips (not committed)
+├── data/videos/       # sample input clips
 └── outputs/           # rendered videos (not committed)
 ```
 
