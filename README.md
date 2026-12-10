@@ -91,7 +91,9 @@ Output: `outputs/<clip>_tactical.mp4` and `outputs/<clip>_tactical_summary.png`.
 ## 🏋️ Training the models
 
 All three models were **fine-tuned from YOLO11 by me** on a Kaggle T4 GPU, fully from the command line
-(`kaggle datasets create` → `kaggle kernels push` → `kaggle kernels output`):
+(`kaggle datasets create` → `kaggle kernels push` → `kaggle kernels output`).
+The training notebook, logs and outputs are public on Kaggle:
+[**football-tactical-ai-training**](https://www.kaggle.com/code/ghassenlatrach/football-tactical-ai-training).
 
 | Weights | Task | Base | Img size | Epochs | GPU time | Validation result |
 |---|---|---|---|---|---|---|
