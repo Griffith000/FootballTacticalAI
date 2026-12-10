@@ -6,6 +6,7 @@ __pycache__/
 
 # large / generated files
 *.pt
+!models/*.pt
 *.onnx
 data/videos/*
 !data/videos/.gitkeep
