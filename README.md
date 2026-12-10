@@ -131,7 +131,7 @@ FootballTacticalAI/
 ├── configs/bytetrack.yaml
 ├── notebooks/train_models_kaggle.ipynb
 ├── kaggle/            # CLI training: dataset upload + GPU kernel
-├── models/            # weights (not committed)
+├── models/            # trained weights (included)
 ├── data/videos/       # input clips (not committed)
 └── outputs/           # rendered videos (not committed)
 ```
